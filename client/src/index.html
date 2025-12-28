@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>VeriLens</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+  <!-- Header -->
+  <header class="flex justify-between items-center px-8 py-4 bg-white shadow">
+    <h1 class="text-xl font-bold text-blue-600">VeriLens</h1>
+    <nav class="space-x-6 text-sm text-gray-600">
+      <a href="#">Home</a>
+      <a href="#">How It Works</a>
+      <a href="#">Dashboard</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="text-center py-20 bg-gradient-to-br from-blue-50 to-green-50">
+    <span class="inline-block mb-4 px-4 py-1 text-sm rounded-full bg-blue-100 text-blue-600">
+      Transparent Verification
+    </span>
+
+    <h2 class="text-5xl font-bold mb-4">
+      Verify Crisis News
+      <span class="block text-blue-600">With Confidence</span>
+    </h2>
+
+    <p class="max-w-2xl mx-auto text-gray-600 mb-8">
+      VeriLens helps you evaluate the credibility of crisis-related news through
+      transparent, AI-powered analysis.
+    </p>
+
+    <a href="#analyze" class="px-6 py-3 bg-blue-600 text-white rounded-lg">
+      Analyze News Now
+    </a>
+  </section>
+
+  <!-- Analyzer Card -->
+  <section id="analyze" class="py-20 flex justify-center">
+    <div class="bg-white w-full max-w-2xl rounded-xl shadow-lg p-8 space-y-6">
+
+      <h3 class="text-2xl font-semibold text-center">Paste News to Analyze</h3>
+      <p class="text-sm text-gray-500 text-center">
+        This tool does not censor content. It provides decision-support during crisis situations.
+      </p>
+
+      <textarea
+        id="newsInput"
+        class="w-full h-40 border rounded-lg p-4 focus:outline-none focus:ring-2 focus:ring-blue-500"
+        placeholder="Paste the news text here..."
+      ></textarea>
+
+      <input
+        type="url"
+        class="w-full border rounded-lg p-3"
+        placeholder="Paste news article link (optional)"
+      />
+
+      <button
+        id="analyzeBtn"
+        class="w-full py-3 rounded-lg text-white font-semibold bg-gradient-to-r from-blue-500 to-green-500"
+      >
+        Analyze Credibility
+      </button>
+
+      <!-- Result Box -->
+      <div id="resultBox" class="hidden border rounded-lg p-4 bg-gray-50">
+        <h4 id="resultTitle" class="font-semibold mb-2"></h4>
+        <p id="resultDesc" class="text-sm mb-2"></p>
+        <p class="text-sm"><b>Verdict:</b> <span id="verdict"></span></p>
+        <p class="text-sm"><b>Risk Level:</b> <span id="risk"></span></p>
+        <p class="text-sm"><b>Credibility Score:</b> <span id="score"></span></p>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="./app.js"></script>
+</body>
+</html>
